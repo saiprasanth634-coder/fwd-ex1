@@ -1,5 +1,5 @@
 # EX01 Developing a Simple Webserver
-## Date:16-11-2026
+## Date:28-11-2026
 ## REG NO:26019095
 
 ## AIM:
@@ -37,21 +37,52 @@ Start the server script and check for errors.
 Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 ## PROGRAM:
-~~~from http.server import HTTPServer, BaseHTTPRequestHandler
+~~~
+
+from http.server import HTTPServer, BaseHTTPRequestHandler
 content = """
 
+
+<!DOCTYPE html>
 <html>
 <head>
     <title>TCP/IP Model</title>
 </head>
 <body>
 
-<h1>TCP/IP Model</h1>
+<h2 align="center">TCP/IP Model</h2>
 
-<h2>1. Application Layer</h2>
-<h2>2. Transport Layer</h2>
-<h2>3. Internet Layer</h2>
-<h2>4. Network Access Layer</h2>
+<table border="1" cellpadding="10" cellspacing="0" align="center">
+    <tr>
+        <th>Layer No</th>
+        <th>Layer Name</th>
+        <th>Function</th>
+    </tr>
+
+    <tr>
+        <td>1</td>
+        <td>Application Layer</td>
+        <td>Provides services to users.</td>
+    </tr>
+
+    <tr>
+        <td>2</td>
+        <td>Transport Layer</td>
+        <td>Provides data delivery.</td>
+    </tr>
+
+    <tr>
+        <td>3</td>
+        <td>Internet Layer</td>
+        <td>Handles IP addressing and routing.</td>
+    </tr>
+
+    <tr>
+        <td>4</td>
+        <td>Network Access Layer</td>
+        <td>Transfers data through the network.</td>
+    </tr>
+</table>
 
 </body>
 </html>
@@ -73,9 +104,9 @@ httpd.serve_forever()
 
 
 ## OUTPUT:
-![alt text](<Screenshot 2026-11-14 160608.png>)
 
-![alt text](<Screenshot 2026-11-16 111034.png>)
+![alt text](<Screenshot 2026-12-01 142603-1.png>)
+![alt text](<Screenshot 2026-12-01 142015-1.png>)
 
 ## RESULT:
 The program for implementing simple webserver is executed successfully.
